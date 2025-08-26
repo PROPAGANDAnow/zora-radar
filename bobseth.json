@@ -1,0 +1,2112 @@
+{
+  "timestamp": "2025-08-02T09:21:10.176Z",
+  "profile": "bobseth",
+  "balancesResponse": {
+    "data": {
+      "profile": {
+        "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+        "handle": "bobseth",
+        "avatar": {
+          "previewImage": {
+            "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+            "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+            "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+          }
+        },
+        "coinBalances": {
+          "count": 70,
+          "edges": [
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000020017161400482114215925002",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZmU5ZWRlNDQ3OGFkMjAwYTIxODYxNzVhODFmOWNlOWYwZTY3OTI3MC4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHhmZTllZGU0NDc4YWQyMDBhMjE4NjE3NWE4MWY5Y2U5ZjBlNjc5Mjcw",
+                  "name": "propaganda",
+                  "description": "",
+                  "address": "0xfe9ede4478ad200a2186175a81f9ce9f0e679270",
+                  "symbol": "propaganda",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "4505971.860456",
+                  "volume24h": "120436.45",
+                  "createdAt": "2025-07-25T22:20:11",
+                  "creatorAddress": "0xc51e259376eda667d831816e78b22dc90171d9ac",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "739440979654221248856064",
+                        "amountDecimal": 739440.9796542212
+                      },
+                      "amountUsd": "40853.77"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0011290313788325621798242180362493852862",
+                    "currencyAddress": "0xfe9ede4478ad200a2186175a81f9ce9f0e679270",
+                    "priceInPoolToken": "0.0204351301643650000439134117868889006786048412322998046875"
+                  },
+                  "marketCap": "1133528.15",
+                  "marketCapDelta24h": "-429530.62",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiaywfzskhoqqtr4xshz6musta2jdtx6sd5d2jsjejydfcbe6iqupq",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x0ad211ae5a808a344ce068ea24a6c0dc5a844884",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY4ODQwMzAyZWFhZTA0YmZkYTgwYWY0Ng==",
+                    "handle": "propaganda",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "e^Lg^a.hvp+KBV%1o@sEwgkpM}V{ScOAaKt6k8o3o3kVayj[ayf6af",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNodjZnbHVtZTRrdndtMnJ4NTJyZHN1YTNrMjR6c2FiaXJ5N2p0dXE1NWZvaGRrcWtxcHk=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNodjZnbHVtZTRrdndtMnJ4NTJyZHN1YTNrMjR6c2FiaXJ5N2p0dXE1NWZvaGRrcWtxcHk="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeichv6glume4kvwm2rx52rdsua3k24zsabiry7jtuq55fohdkqkqpy",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNodjZnbHVtZTRrdndtMnJ4NTJyZHN1YTNrMjR6c2FiaXJ5N2p0dXE1NWZvaGRrcWtxcHk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNodjZnbHVtZTRrdndtMnJ4NTJyZHN1YTNrMjR6c2FiaXJ5N2p0dXE1NWZvaGRrcWtxcHk=",
+                      "blurhash": "e^Lg^a.hvp+KBV%1o@sEwgkpM}V{ScOAaKt6k8o3o3kVayj[ayf6af"
+                    }
+                  },
+                  "uniqueHolders": 753,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0xfe9ede4478ad200a2186175a81f9ce9f0e679270",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000003650735985540334855403348",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4NjBkOWI2MTc5MzVhZTU1NmUzMjI5YTZhOTdmYzA4MGIzOWUyYTA0Mi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHg2MGQ5YjYxNzkzNWFlNTU2ZTMyMjlhNmE5N2ZjMDgwYjM5ZTJhMDQy",
+                  "name": "bobseth",
+                  "description": "",
+                  "address": "0x60d9b617935ae556e3229a6a97fc080b39e2a042",
+                  "symbol": "bobseth",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "32763.864235",
+                  "volume24h": "34.7",
+                  "createdAt": "2025-06-20T18:33:51",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "6354728284408090984448",
+                        "amountDecimal": 6354.728284408091
+                      },
+                      "amountUsd": "351.10"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000058198021488268139907095305720603587687",
+                    "currencyAddress": "0x60d9b617935ae556e3229a6a97fc080b39e2a042",
+                    "priceInPoolToken": "0.00105336677679500009298385609923798256204463541507720947265625"
+                  },
+                  "marketCap": "65929.36",
+                  "marketCapDelta24h": "-2120.2",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeickvscjuauh6ji3gb5k7adp6cvsd3dzz6lfzmglr4u6uxmzkggmse",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeignllptrdcu4um7ryh3cyfbq667ruq3riae2g25lwglfwphkie4bm",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                      "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae"
+                    }
+                  },
+                  "uniqueHolders": 33,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x60d9b617935ae556e3229a6a97fc080b39e2a042",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0x5e5d19d22c85a4aef7c1fdf25fb22a5a38f71040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000002123707012375125419262555",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MjY2MWQxZTczNGIwYmFiZWM3NWVjNGJhMTQ2ZDkxOTMwOTE3MWQzZi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHgyNjYxZDFlNzM0YjBiYWJlYzc1ZWM0YmExNDZkOTE5MzA5MTcxZDNm",
+                  "name": "chamomileandhoney",
+                  "description": "",
+                  "address": "0x2661d1e734b0babec75ec4ba146d919309171d3f",
+                  "symbol": "chamomileandhoney",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "3491.309959",
+                  "volume24h": "35.11",
+                  "createdAt": "2025-06-20T16:28:51",
+                  "creatorAddress": "0x0b4b2e46785876414841e859e0fef501758670b0",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "1684435013864324857856",
+                        "amountDecimal": 1684.435013864325
+                      },
+                      "amountUsd": "93.06"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000059365206676370986935482412764597401076",
+                    "currencyAddress": "0x2661d1e734b0babec75ec4ba146d919309171d3f",
+                    "priceInPoolToken": "0.00107449247949199994979496697311560637899674475193023681640625"
+                  },
+                  "marketCap": "67280.56",
+                  "marketCapDelta24h": "-2084.73",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiayaz6ennij7pktvwa52pvqqagpajniqvxbfug3pna6ljnchqva44",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x0b4b2e46785876414841e859e0fef501758670b0",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY2YjFhMzc1MzljNWRmMDE3YWU0MmY3Nw==",
+                    "handle": "chamomileandhoney",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "ePIEttRO_Ne.n$?ux]s:xuRjIU-;IUWXNGR*IUxuoKM{aexuozWBV@",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWN3ZnByeXF2dnlrazQ3eXVhY21zdG1iNHpyanN4aXlqcXdzeDZwbmVzZ29lc3lldHhhNWE=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWN3ZnByeXF2dnlrazQ3eXVhY21zdG1iNHpyanN4aXlqcXdzeDZwbmVzZ29lc3lldHhhNWE="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeicwfpryqvvykk47yuacmstmb4zrjsxiyjqwsx6pnesgoesyetxa5a",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWN3ZnByeXF2dnlrazQ3eXVhY21zdG1iNHpyanN4aXlqcXdzeDZwbmVzZ29lc3lldHhhNWE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWN3ZnByeXF2dnlrazQ3eXVhY21zdG1iNHpyanN4aXlqcXdzeDZwbmVzZ29lc3lldHhhNWE=",
+                      "blurhash": "ePIEttRO_Ne.n$?ux]s:xuRjIU-;IUWXNGR*IUxuoKM{aexuozWBV@"
+                    }
+                  },
+                  "uniqueHolders": 15,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x2661d1e734b0babec75ec4ba146d919309171d3f",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0x5e5d19d22c85a4aef7c1fdf25fb22a5a38f71040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000007323197578493987039405319",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MjlkM2U3NDA0MzJmODFmOWRhODMyNjA4OWQwNDcxZjg4YWNmYjJlMi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHgyOWQzZTc0MDQzMmY4MWY5ZGE4MzI2MDg5ZDA0NzFmODhhY2ZiMmUy",
+                  "name": "slokhh",
+                  "description": "",
+                  "address": "0x29d3e740432f81f9da8326089d0471f88acfb2e2",
+                  "symbol": "slokhh",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "355.890406",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-07-27T00:51:51",
+                  "creatorAddress": "0x6e670712bfd51bb33d02b011b5cb6eec8f4a81b6",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "38658907586773671936",
+                        "amountDecimal": 38.65890758677367
+                      },
+                      "amountUsd": "2.14"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000051631345783031612776708734421129592631",
+                    "currencyAddress": "0x29d3e740432f81f9da8326089d0471f88acfb2e2",
+                    "priceInPoolToken": "0.000093451191120000004042105146151442340851644985377788543701171875"
+                  },
+                  "marketCap": "7330.92",
+                  "marketCapDelta24h": "-1398.85",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeidljwjzvuoeqp6fq7kurzz37c4ns7x3hsea3mvd2vobr6kpdxcj4y",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x6e670712bfd51bb33d02b011b5cb6eec8f4a81b6",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY4ODU3ODE4YWQ2YzlhODUxZWRhNzdhZQ==",
+                    "handle": "slokhh",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "egNci}e.GHW=Iou6WXspaysoNGj[ROn%oyOYa}jYa|n$s;aysofkoz",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZjNnlnaW5jYmFnbjQ1N3VwN3UzYWlkcHEyaTczcnN4bHpyd3BscWJ5cHhub2lidHlid2U=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZjNnlnaW5jYmFnbjQ1N3VwN3UzYWlkcHEyaTczcnN4bHpyd3BscWJ5cHhub2lidHlid2U="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeifc6ygincbagn457up7u3aidpq2i73rsxlzrwplqbypxnoibtybwe",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZjNnlnaW5jYmFnbjQ1N3VwN3UzYWlkcHEyaTczcnN4bHpyd3BscWJ5cHhub2lidHlid2U=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZjNnlnaW5jYmFnbjQ1N3VwN3UzYWlkcHEyaTczcnN4bHpyd3BscWJ5cHhub2lidHlid2U=",
+                      "blurhash": "egNci}e.GHW=Iou6WXspaysoNGj[ROn%oyOYa}jYa|n$s;aysofkoz"
+                    }
+                  },
+                  "uniqueHolders": 4,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x29d3e740432f81f9da8326089d0471f88acfb2e2",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000306443390199537047196173",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4N2JkYTlhOGMyNTExYzZmZmRiODllZDljZjc1NThkNjIyOTFlODA2MS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHg3YmRhOWE4YzI1MTFjNmZmZGI4OWVkOWNmNzU1OGQ2MjI5MWU4MDYx",
+                  "name": "crystaltai",
+                  "description": "",
+                  "address": "0x7bda9a8c2511c6ffdb89ed9cf7558d62291e8061",
+                  "symbol": "crystaltai",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "2385.468704",
+                  "volume24h": "4.16",
+                  "createdAt": "2025-06-20T17:14:39",
+                  "creatorAddress": "0x2db01b9490c661375e55389ea04e40a5f0aee5b2",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "2007418624961634107392",
+                        "amountDecimal": 2007.4186249616341
+                      },
+                      "amountUsd": "110.91"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00011740607736156644216781926131539965646",
+                    "currencyAddress": "0x7bda9a8c2511c6ffdb89ed9cf7558d62291e8061",
+                    "priceInPoolToken": "0.0021250148737690000184941130356719440896995365619659423828125"
+                  },
+                  "marketCap": "124112.64",
+                  "marketCapDelta24h": "-21941.79",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiegc4i3sqsyy2ty3ebsnd5jsr4yz36n35iwetlxkjrjgcej5rd6xu",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x2db01b9490c661375e55389ea04e40a5f0aee5b2",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY2Yjc4YjU4M2I5MjcwZTQyNDIxMjllZQ==",
+                    "handle": "crystaltai",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "ejMtN@M{_Nt7xt-;ofM{ayRjo~t7s8WANG-:WBIVj]oJs:fPNGayxu",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWJvZHZiN24zenc1N2xvbmp5aHpqdXJ3ZGlhMnpqZ2h5cXZ1ZGVqa2N0cXZnaWhtZWNqcWk=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWJvZHZiN24zenc1N2xvbmp5aHpqdXJ3ZGlhMnpqZ2h5cXZ1ZGVqa2N0cXZnaWhtZWNqcWk="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafkreibodvb7n3zw57lonjyhzjurwdia2zjghyqvudejkctqvgihmecjqi",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWJvZHZiN24zenc1N2xvbmp5aHpqdXJ3ZGlhMnpqZ2h5cXZ1ZGVqa2N0cXZnaWhtZWNqcWk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWJvZHZiN24zenc1N2xvbmp5aHpqdXJ3ZGlhMnpqZ2h5cXZ1ZGVqa2N0cXZnaWhtZWNqcWk=",
+                      "blurhash": "ejMtN@M{_Nt7xt-;ofM{ayRjo~t7s8WANG-:WBIVj]oJs:fPNGayxu"
+                    }
+                  },
+                  "uniqueHolders": 21,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x7bda9a8c2511c6ffdb89ed9cf7558d62291e8061",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0x5e5d19d22c85a4aef7c1fdf25fb22a5a38f71040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010000000000000000000000000",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4N2RhM2JhZTQ0OTAwMTk0MzcwMjdlYzcxZTc5MDAzNmM0OWI0NTViNi4kLjB4NzU1OGI5YTY0NGNjZDNjODE1ZjdiNzE3MjEzZGZmMGIwYTliMGY5OA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDdkYTNiYWU0NDkwMDE5NDM3MDI3ZWM3MWU3OTAwMzZjNDliNDU1YjY=",
+                  "name": "DOA _ 001",
+                  "description": "",
+                  "address": "0x7da3bae4490019437027ec71e790036c49b455b6",
+                  "symbol": "DOA _ 001",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "717.558426",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-03T16:58:51",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "0",
+                        "amountDecimal": 0
+                      },
+                      "amountUsd": "0.00"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031874086732217229286591162788029060552",
+                    "currencyAddress": "0x7da3bae4490019437027ec71e790036c49b455b6",
+                    "priceInPoolToken": "0.0000000009118689999999999661599203696509853556140257069273502565920352935791015625"
+                  },
+                  "marketCap": "1710.00",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeigdy4yyxueakzthwb56zegvveeelzmq4zns7hwjfbj2onpb7najqu",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x7558b9a644ccd3c815f7b717213dff0b0a9b0f98",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeicdoucv6fewtpwlywi6z6zfgmrt7bddf56zgau25z2tbqbjf3iloa",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNkb3VjdjZmZXd0cHdseXdpNno2emZnbXJ0N2JkZGY1NnpnYXUyNXoydGJxYmpmM2lsb2E=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNkb3VjdjZmZXd0cHdseXdpNno2emZnbXJ0N2JkZGY1NnpnYXUyNXoydGJxYmpmM2lsb2E=",
+                      "blurhash": "eVN1[O8{jux[.7offQf6fkay_M%fWBWBM{WBa{fjf7j[Rjt7ofRjRj"
+                    }
+                  },
+                  "uniqueHolders": 3,
+                  "uniswapV3PoolAddress": "0x6dc2b69bb3caf5d192c2ffcb5519c5dae06c2624"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010000000000000000000000000",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4Mjg4MGU4MjdiNjQzOTA1ZTk4Mzg2YWY5YTNhN2UzNjA5NTVmZGY5MC4kLjB4NzU1OGI5YTY0NGNjZDNjODE1ZjdiNzE3MjEzZGZmMGIwYTliMGY5OA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDI4ODBlODI3YjY0MzkwNWU5ODM4NmFmOWEzYTdlMzYwOTU1ZmRmOTA=",
+                  "name": "CPA stickers!",
+                  "description": "",
+                  "address": "0x2880e827b643905e98386af9a3a7e360955fdf90",
+                  "symbol": "CPA stickers!",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.0",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-03T17:01:43",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "0",
+                        "amountDecimal": 0
+                      },
+                      "amountUsd": "0.00"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031764818410643725930186419182110334110",
+                    "currencyAddress": "0x2880e827b643905e98386af9a3a7e360955fdf90",
+                    "priceInPoolToken": "0.00000000090874300000000003299622264329483967149059253642917610704898834228515625"
+                  },
+                  "marketCap": "2065.91",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeib6qpoze3nqkbed2vkk2qdu3ck6tkrb67gjtt3bcbdmj6ojobkani",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x7558b9a644ccd3c815f7b717213dff0b0a9b0f98",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeig2s44shffyfqlpuwajrlgrjtehlmwpsyhrxaeznd7jj6bw4s5alq",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWcyczQ0c2hmZnlmcWxwdXdhanJsZ3JqdGVobG13cHN5aHJ4YWV6bmQ3amo2Ync0czVhbHE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWcyczQ0c2hmZnlmcWxwdXdhanJsZ3JqdGVobG13cHN5aHJ4YWV6bmQ3amo2Ync0czVhbHE=",
+                      "blurhash": "eDSPRuaIoeIU?wnKnLjrbdbc-=V=WBflogNgSkWBoIs.%jp1kCt6I9"
+                    }
+                  },
+                  "uniqueHolders": 2,
+                  "uniswapV3PoolAddress": "0x5da7130060c8b5fef615af1d2167d90d504bea66"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000009879693863449999999999999",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4OWNmYTBmM2UxMWJjZDE0MzkxZTYzNmQ1MzI3YThjNjU1NjcwOTQ2ZS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDljZmEwZjNlMTFiY2QxNDM5MWU2MzZkNTMyN2E4YzY1NTY3MDk0NmU=",
+                  "name": "It’s time for hats ",
+                  "description": "",
+                  "address": "0x9cfa0f3e11bcd14391e636d5327a8c655670946e",
+                  "symbol": "It’s time for hats ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.48419",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-28T03:45:23",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "109895549345991",
+                        "amountDecimal": 0.000109895549345991
+                      },
+                      "amountUsd": "0.38"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031764818410643725930186419182110334110",
+                    "currencyAddress": "0x9cfa0f3e11bcd14391e636d5327a8c655670946e",
+                    "priceInPoolToken": "0.00000000090874300000000003299622264329483967149059253642917610704898834228515625"
+                  },
+                  "marketCap": "2308.08",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeia4eswr27yth5kqijyxq5dxtl2sb6ho4r5o3kok7rkvkvc6xeck5u",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeiauhqk7goch4igdltrb6gkvzzrxz7mueongyzlw44r2ep7kiw2kym",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWF1aHFrN2dvY2g0aWdkbHRyYjZna3Z6enJ4ejdtdWVvbmd5emx3NDRyMmVwN2tpdzJreW0=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWF1aHFrN2dvY2g0aWdkbHRyYjZna3Z6enJ4ejdtdWVvbmd5emx3NDRyMmVwN2tpdzJreW0=",
+                      "blurhash": "eJH2l._NVIr]E{t9MxbXxuRPZ$nNK1yDQ.xtM|xZRPX8%gR*oMV?oy"
+                    }
+                  },
+                  "uniqueHolders": 4,
+                  "uniswapV3PoolAddress": "0x2c185af44a52de3bbe2608c90103f28acc472ada"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000009861631211548048784056943",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4NGU5Y2IxYjBhMmMyYWRlNThkMzFjNmYwMmY4NjEwZDlkOTZiODgxNS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDRlOWNiMWIwYTJjMmFkZTU4ZDMxYzZmMDJmODYxMGQ5ZDk2Yjg4MTU=",
+                  "name": "Zora, help me pay for my tab ",
+                  "description": "The whisky coke was $15",
+                  "address": "0x4e9cb1b0a2c2ade58d31c6f02f8610d9d96b8815",
+                  "symbol": "Zora, help me pay for my tab ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.802626",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-20T02:51:23",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "126896387496059",
+                        "amountDecimal": 0.000126896387496059
+                      },
+                      "amountUsd": "0.44"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031764818410643725930186419182110334110",
+                    "currencyAddress": "0x4e9cb1b0a2c2ade58d31c6f02f8610d9d96b8815",
+                    "priceInPoolToken": "0.00000000090874300000000003299622264329483967149059253642917610704898834228515625"
+                  },
+                  "marketCap": "3420.72",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeibf6ssuvcprbklfw2p5zw7rrkf5gk2k3tmybq5l27a6jibiu2n2ua",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeihixlf4y3evl5aosynjbkvkuieargc3tkdhsm5xrfvt54jyyjgy5a",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhpeGxmNHkzZXZsNWFvc3luamJrdmt1aWVhcmdjM3RrZGhzbTV4cmZ2dDU0anl5amd5NWE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhpeGxmNHkzZXZsNWFvc3luamJrdmt1aWVhcmdjM3RrZGhzbTV4cmZ2dDU0anl5amd5NWE=",
+                      "blurhash": "eHH_9:0f%LA0J:9D.8$gD+xD?ujCD*WXxWpHX5X9R.W=Nax]xDWVWU"
+                    }
+                  },
+                  "uniqueHolders": 7,
+                  "uniswapV3PoolAddress": "0x2d3df9c46440b0a38cea9baca76d263aa94c79f5"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000009638085662014999999999999",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZjFlNjU3MTcxNWQ4YWEyZmUzN2RmMmEwYWRjYzBlNjczOGY3OTcyMC4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGYxZTY1NzE3MTVkOGFhMmZlMzdkZjJhMGFkY2MwZTY3MzhmNzk3MjA=",
+                  "name": "Friends ",
+                  "description": "",
+                  "address": "0xf1e6571715d8aa2fe37df2a0adcc0e6738f79720",
+                  "symbol": "Friends ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "1.458098",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-28T03:44:49",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "330676699949130",
+                        "amountDecimal": 0.00033067669994913
+                      },
+                      "amountUsd": "1.16"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031764818410643725930186419182110334110",
+                    "currencyAddress": "0xf1e6571715d8aa2fe37df2a0adcc0e6738f79720",
+                    "priceInPoolToken": "0.00000000090874300000000003299622264329483967149059253642917610704898834228515625"
+                  },
+                  "marketCap": "2305.66",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiggwed3zkt2wdvcedzdf3ls2rcjkwhstkqzqmwh42okyf32mzejx4",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeibvbw6k6tgb6pu7ruzqsoplf3wqm6ljnzvvubr7kqds6gc2kdtjiq",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJ2Ync2azZ0Z2I2cHU3cnV6cXNvcGxmM3dxbTZsam56dnZ1YnI3a3FkczZnYzJrZHRqaXE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJ2Ync2azZ0Z2I2cHU3cnV6cXNvcGxmM3dxbTZsam56dnZ1YnI3a3FkczZnYzJrZHRqaXE=",
+                      "blurhash": "e8K0=q0i_1IUIWC79H?aS5-nTJI[H[s,WFEStQIprXR%IW%0x[E+xt"
+                    }
+                  },
+                  "uniqueHolders": 6,
+                  "uniswapV3PoolAddress": "0xef0483c0aa6cde02a7b9e171360056a9e87b2a6d"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000701419746071183032172754",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4N2EyYWNiMzVkYTBiNTQ1Mjc5NTFhMzFjNDcwOWQ5ZDc3ZTcxOWUzNC4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHg3YTJhY2IzNWRhMGI1NDUyNzk1MWEzMWM0NzA5ZDlkNzdlNzE5ZTM0",
+                  "name": "austinhurwitz",
+                  "description": "",
+                  "address": "0x7a2acb35da0b54527951a31c4709d9d77e719e34",
+                  "symbol": "austinhurwitz",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "1060.003284",
+                  "volume24h": "3.99",
+                  "createdAt": "2025-06-27T18:32:19",
+                  "creatorAddress": "0x1756c25e95aef4b78c7ca7f9e613e8e4cee3f245",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "147781115233001504768",
+                        "amountDecimal": 147.78111523300151
+                      },
+                      "amountUsd": "8.16"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000043345946812481851974362253513016708559",
+                    "currencyAddress": "0x7a2acb35da0b54527951a31c4709d9d77e719e34",
+                    "priceInPoolToken": "0.000784548668724000040734789518381830930593423545360565185546875"
+                  },
+                  "marketCap": "73309.93",
+                  "marketCapDelta24h": "3190.1",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeicx4y5xjqvtl5hiy6vz7w6enheherguiwryks5l6uv5a6ilrbz6eq",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x1756c25e95aef4b78c7ca7f9e613e8e4cee3f245",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY2YTI4NmU5NjJmMzdjNTNkN2M0ZmNkMQ==",
+                    "handle": "austinhurwitz",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "esPFZlj=_^X8s:GSSxv,rtofwPX7ScnPSxSbjYoNX8jGw0bFS|n+r@",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWVtejd0bWlpZXp0ZGlsamFhaWxld3I3Y3JlM3E0eWV1cXU0dGF6YzN2YmM0MjdtZ2Izc3U=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWVtejd0bWlpZXp0ZGlsamFhaWxld3I3Y3JlM3E0eWV1cXU0dGF6YzN2YmM0MjdtZ2Izc3U="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafkreiemz7tmiieztdiljaailewr7cre3q4yeuqu4tazc3vbc427mgb3su",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWVtejd0bWlpZXp0ZGlsamFhaWxld3I3Y3JlM3E0eWV1cXU0dGF6YzN2YmM0MjdtZ2Izc3U=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWVtejd0bWlpZXp0ZGlsamFhaWxld3I3Y3JlM3E0eWV1cXU0dGF6YzN2YmM0MjdtZ2Izc3U=",
+                      "blurhash": "esPFZlj=_^X8s:GSSxv,rtofwPX7ScnPSxSbjYoNX8jGw0bFS|n+r@"
+                    }
+                  },
+                  "uniqueHolders": 12,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x7a2acb35da0b54527951a31c4709d9d77e719e34",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0x5e5d19d22c85a4aef7c1fdf25fb22a5a38f71040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000001541542963530527484459650",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZjFiMzI5ODg4N2M5NmYzZTc5MTFhYmYyZjEwNmQxYTU4MmVhYjdkMS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHhmMWIzMjk4ODg3Yzk2ZjNlNzkxMWFiZjJmMTA2ZDFhNTgyZWFiN2Qx",
+                  "name": "clay",
+                  "description": "",
+                  "address": "0xf1b3298887c96f3e7911abf2f106d1a582eab7d1",
+                  "symbol": "clay",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "759.396321",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-07-26T22:48:19",
+                  "creatorAddress": "0x3da17f3728beff12e38fbca31e27e14267c9c612",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "95191399365597429760",
+                        "amountDecimal": 95.19139936559743
+                      },
+                      "amountUsd": "5.26"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000017001903370907226450807273709795364240",
+                    "currencyAddress": "0xf1b3298887c96f3e7911abf2f106d1a582eab7d1",
+                    "priceInPoolToken": "0.0003077293642499999751747929987999441436841152608394622802734375"
+                  },
+                  "marketCap": "27813.28",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeibe4ku7ei7jrtfvhr2fv72orvmzwf6ei7faejndtxchyu5lc3sxbm",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x3da17f3728beff12e38fbca31e27e14267c9c612",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWI4MGY3Njc0OGVhMDFiNTNkZjY5NA==",
+                    "handle": "clay",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "e15hV=j@00og9Fj[ayofayWB0JWB9Fj[%MWBa{ayWUoM9Fj[xuj@-;",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWh1Z3QzMmNkd3AybmltZGs0aXV6eWhnZmJ2b3N5NHJuN2NmeGhraW00a2w2emh3ZXhlaGk=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWh1Z3QzMmNkd3AybmltZGs0aXV6eWhnZmJ2b3N5NHJuN2NmeGhraW00a2w2emh3ZXhlaGk="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeihugt32cdwp2nimdk4iuzyhgfbvosy4rn7cfxhkim4kl6zhwexehi",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWh1Z3QzMmNkd3AybmltZGs0aXV6eWhnZmJ2b3N5NHJuN2NmeGhraW00a2w2emh3ZXhlaGk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWh1Z3QzMmNkd3AybmltZGs0aXV6eWhnZmJ2b3N5NHJuN2NmeGhraW00a2w2emh3ZXhlaGk=",
+                      "blurhash": "e15hV=j@00og9Fj[ayofayWB0JWB9Fj[%MWBa{ayWUoM9Fj[xuj@-;"
+                    }
+                  },
+                  "uniqueHolders": 22,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0xf1b3298887c96f3e7911abf2f106d1a582eab7d1",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000276758882970123974249598",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4Y2RkNzBkZDdlZGVjNGVhMGYwMjZkOTYyNmNhYTk4ZWE4Y2U3MzdjYi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHhjZGQ3MGRkN2VkZWM0ZWEwZjAyNmQ5NjI2Y2FhOThlYThjZTczN2Ni",
+                  "name": "edwinsonline",
+                  "description": "",
+                  "address": "0xcdd70dd7edec4ea0f026d9626caa98ea8ce737cb",
+                  "symbol": "edwinsonline",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "110435.422694",
+                  "volume24h": "216.04",
+                  "createdAt": "2025-07-27T22:52:25",
+                  "creatorAddress": "0x8f03a52f67ad86f44c2b74949fca79a13dc41e40",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "14174651648236199084032",
+                        "amountDecimal": 14174.651648236199
+                      },
+                      "amountUsd": "783.14"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000065527899729855418999876208873026559524",
+                    "currencyAddress": "0xcdd70dd7edec4ea0f026d9626caa98ea8ce737cb",
+                    "priceInPoolToken": "0.00118603537995700010487798436997763928957283496856689453125"
+                  },
+                  "marketCap": "76707.58",
+                  "marketCapDelta24h": "-11848.22",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeib2y2sqx7qx2we3rrfplt6d5ydxiaqbodei2fy6gdfp6wb33gtpju",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x8f03a52f67ad86f44c2b74949fca79a13dc41e40",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY4ODZhZDlhN2U0OGIzODZiN2NjN2Y2YQ==",
+                    "handle": "edwinsonline",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eWK1L8D$.StSNG^ks:EMNGs:9FWB00xuMxbIo#Rjs:t6NHkCofofxt",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQ1aHFjMjc2ZnVwbXl3dGVuamJtYW9oeWdmdmR3Mm5wNDVvM2c3ZjNmZXR3dDZnZGhidWE=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQ1aHFjMjc2ZnVwbXl3dGVuamJtYW9oeWdmdmR3Mm5wNDVvM2c3ZjNmZXR3dDZnZGhidWE="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeid5hqc276fupmywtenjbmaohygfvdw2np45o3g7f3fetwt6gdhbua",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQ1aHFjMjc2ZnVwbXl3dGVuamJtYW9oeWdmdmR3Mm5wNDVvM2c3ZjNmZXR3dDZnZGhidWE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQ1aHFjMjc2ZnVwbXl3dGVuamJtYW9oeWdmdmR3Mm5wNDVvM2c3ZjNmZXR3dDZnZGhidWE=",
+                      "blurhash": "eWK1L8D$.StSNG^ks:EMNGs:9FWB00xuMxbIo#Rjs:t6NHkCofofxt"
+                    }
+                  },
+                  "uniqueHolders": 116,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0xcdd70dd7edec4ea0f026d9626caa98ea8ce737cb",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000005513445265581330779999996",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4NzIxZjU3YWI0YTg1MmM4OWFkYjNjYzY3ZmU0YWYxYjNkYjBkMDMzMS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDcyMWY1N2FiNGE4NTJjODlhZGIzY2M2N2ZlNGFmMWIzZGIwZDAzMzE=",
+                  "name": "design roast ethdenver",
+                  "description": "",
+                  "address": "0x721f57ab4a852c89adb3cc67fe4af1b3db0d0331",
+                  "symbol": "design roast ethdenver",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "245.613954",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-02T23:04:23",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "4571321024954240",
+                        "amountDecimal": 0.00457132102495424
+                      },
+                      "amountUsd": "15.98"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000031764818410643725930186419182110334110",
+                    "currencyAddress": "0x721f57ab4a852c89adb3cc67fe4af1b3db0d0331",
+                    "priceInPoolToken": "0.00000000090874300000000003299622264329483967149059253642917610704898834228515625"
+                  },
+                  "marketCap": "1627.13",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeicmwvl7m3fwoycrbzhibbftchpqt7dw76whpm5ddngoe5sjejwn5u",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeidk2irrnjmgdq7mcb6nsgqqctbp45vvqedixq7rmq2l7xjoxbdhqa",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRrMmlycm5qbWdkcTdtY2I2bnNncXFjdGJwNDV2dnFlZGl4cTdybXEybDd4am94YmRocWE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRrMmlycm5qbWdkcTdtY2I2bnNncXFjdGJwNDV2dnFlZGl4cTdybXEybDd4am94YmRocWE=",
+                      "blurhash": "ebG+Exf9NHo#bI~pa#WBozogkWWYt7j?WVE3kWj]oeoIRlR+RkWBjE"
+                    }
+                  },
+                  "uniqueHolders": 11,
+                  "uniswapV3PoolAddress": "0x39d939ac0c1b892f8e977263cd0111f3e36065e7"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000858301735967675052439568",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MGYxYmRlMGNlMjk1OWIwMjY5ODJiMGNjODhlYWZlZDA5YTQ1YWM2My4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHgwZjFiZGUwY2UyOTU5YjAyNjk4MmIwY2M4OGVhZmVkMDlhNDVhYzYz",
+                  "name": "mikididthis",
+                  "description": "",
+                  "address": "0x0f1bde0ce2959b026982b0cc88eafed09a45ac63",
+                  "symbol": "mikididthis",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "74821.994669",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-07-27T14:07:15",
+                  "creatorAddress": "0x58b3d4c05b16721f1825816d16f717bcb914cd63",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "7822079434297854394368",
+                        "amountDecimal": 7822.079434297854
+                      },
+                      "amountUsd": "432.17"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000011206771926869135122331834662167211359",
+                    "currencyAddress": "0x0f1bde0ce2959b026982b0cc88eafed09a45ac63",
+                    "priceInPoolToken": "0.00020283921894599998901435877751708858340862207114696502685546875"
+                  },
+                  "marketCap": "18775.32",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiculsijjruvjx72tyjba7czdgduzbde7xtmep5kokfahlhjdffbey",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x58b3d4c05b16721f1825816d16f717bcb914cd63",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY4ODYzMTE0ODEyYWFhMTkyYTM1Y2IyNg==",
+                    "handle": "mikididthis",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eZMaYgoKV,WUtPr^jYX3bIR:z}a#O+jYr=T1WXr=sSbETDW.j0n,s9",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRkcnRic2ZsaXMyMnpsdHVzcGhqcDdoNWptd2J0eW5uaDI2aHhieGprM3h3NmhuZDdram0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRkcnRic2ZsaXMyMnpsdHVzcGhqcDdoNWptd2J0eW5uaDI2aHhieGprM3h3NmhuZDdram0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeiddrtbsflis22zltusphjp7h5jmwbtynnh26hxbxjk3xw6hnd7kjm",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRkcnRic2ZsaXMyMnpsdHVzcGhqcDdoNWptd2J0eW5uaDI2aHhieGprM3h3NmhuZDdram0=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRkcnRic2ZsaXMyMnpsdHVzcGhqcDdoNWptd2J0eW5uaDI2aHhieGprM3h3NmhuZDdram0=",
+                      "blurhash": "eZMaYgoKV,WUtPr^jYX3bIR:z}a#O+jYr=T1WXr=sSbETDW.j0n,s9"
+                    }
+                  },
+                  "uniqueHolders": 13,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x0f1bde0ce2959b026982b0cc88eafed09a45ac63",
+                    "token1Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000108686120315286771613420",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4NmIxZDYwMjk2MTU2ZTZiMWMwZmI0YTE1YTBhMWYxMzcwOTNmZTdkNS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHg2YjFkNjAyOTYxNTZlNmIxYzBmYjRhMTVhMGExZjEzNzA5M2ZlN2Q1",
+                  "name": "finematics",
+                  "description": "",
+                  "address": "0x6b1d60296156e6b1c0fb4a15a0a1f137093fe7d5",
+                  "symbol": "finematics",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "396767.04155",
+                  "volume24h": "1544.48",
+                  "createdAt": "2025-07-26T13:05:23",
+                  "creatorAddress": "0xc55e87a2cf7906038e314fe193f0d965b561e84c",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "61582027512052478640128",
+                        "amountDecimal": 61582.02751205248
+                      },
+                      "amountUsd": "3402.38"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000085983432281646181064090672582232166689",
+                    "currencyAddress": "0x6b1d60296156e6b1c0fb4a15a0a1f137093fe7d5",
+                    "priceInPoolToken": "0.00155627439909700009124104980173797230236232280731201171875"
+                  },
+                  "marketCap": "94171.83",
+                  "marketCapDelta24h": "-21961.28",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeif3m5t46vawodhlr2yvca5crb3o4shbhq27zygzhcblndte7tjapq",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0xc55e87a2cf7906038e314fe193f0d965b561e84c",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY4ODRkMjVkNDRhZGE0OGJlNmJmMWE1NQ==",
+                    "handle": "finematics",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "e8Eo_Tt7WBt7M{ayj[j[j[fQ00WBofWBt7t7WBWBWBfQ_3oeWBofRj",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRnZTd5aWprc2xsaTZxNXJiYjZnMmJjbmlhbG9jem1hNTZmNXlleXlldnpiZGRvYmdtYnU=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRnZTd5aWprc2xsaTZxNXJiYjZnMmJjbmlhbG9jem1hNTZmNXlleXlldnpiZGRvYmdtYnU="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafybeidge7yijkslli6q5rbb6g2bcnialoczma56f5yeyyevzbddobgmbu",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRnZTd5aWprc2xsaTZxNXJiYjZnMmJjbmlhbG9jem1hNTZmNXlleXlldnpiZGRvYmdtYnU=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRnZTd5aWprc2xsaTZxNXJiYjZnMmJjbmlhbG9jem1hNTZmNXlleXlldnpiZGRvYmdtYnU=",
+                      "blurhash": "e8Eo_Tt7WBt7M{ayj[j[j[fQ00WBofWBt7t7WBWBWBfQ_3oeWBofRj"
+                    }
+                  },
+                  "uniqueHolders": 237,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0x6b1d60296156e6b1c0fb4a15a0a1f137093fe7d5",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000479504726313710031333808",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MDEwNzA3ZWMyZWMzOWFkNDkxOWMwZmUzMDhjMzVmYmE1NzA5ZGY0OS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHgwMTA3MDdlYzJlYzM5YWQ0OTE5YzBmZTMwOGMzNWZiYTU3MDlkZjQ5",
+                  "name": "0xbasil",
+                  "description": "",
+                  "address": "0x010707ec2ec39ad4919c0fe308c35fba5709df49",
+                  "symbol": "0xbasil",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "54291.907481",
+                  "volume24h": "238.22",
+                  "createdAt": "2025-07-26T17:37:19",
+                  "creatorAddress": "0xba9971df689185be869e2b918bc264cb1d0930ad",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "8287972183487248596992",
+                        "amountDecimal": 8287.972183487249
+                      },
+                      "amountUsd": "457.91"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000015507944801664313966379237542340286397",
+                    "currencyAddress": "0x010707ec2ec39ad4919c0fe308c35fba5709df49",
+                    "priceInPoolToken": "0.000280689161120999987331092739850646466948091983795166015625"
+                  },
+                  "marketCap": "17273.83",
+                  "marketCapDelta24h": "-9650.49",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeihart46pyp54mpmczwjcyeaehctlsus2jkslp4eiuwyofwrqfyzru",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0xba9971df689185be869e2b918bc264cb1d0930ad",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1YjUyZjkwMTFmZmM5ZDAwOGZmMTcxMw==",
+                    "handle": "0xbasil",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "e52i:lj@HekAo_thagVvo_j@HeV]ySo_V]MPoxt#R9agththVvMiag",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWN0d3Nwa2l1bmEzZnZ1anZrYXIyZ3NwNzdya2J1bnZoNjJub2tubjVnc3kyaG1zYW1rcnU=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWN0d3Nwa2l1bmEzZnZ1anZrYXIyZ3NwNzdya2J1bnZoNjJub2tubjVnc3kyaG1zYW1rcnU="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "ipfs://bafkreictwspkiuna3fvujvkar2gsp77rkbunvh62noknn5gsy2hmsamkru",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWN0d3Nwa2l1bmEzZnZ1anZrYXIyZ3NwNzdya2J1bnZoNjJub2tubjVnc3kyaG1zYW1rcnU=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFma3JlaWN0d3Nwa2l1bmEzZnZ1anZrYXIyZ3NwNzdya2J1bnZoNjJub2tubjVnc3kyaG1zYW1rcnU=",
+                      "blurhash": "e52i:lj@HekAo_thagVvo_j@HeV]ySo_V]MPoxt#R9agththVvMiag"
+                    }
+                  },
+                  "uniqueHolders": 76,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x010707ec2ec39ad4919c0fe308c35fba5709df49",
+                    "token1Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0xd61a675f8a0c67a73dc3b54fb7318b4d91409040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000008917000000000000000000",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZjFmYzk1ODA3ODQzMzViMjYxM2MxMzkyYTUzMGMxYWEyYTY5YmEzZC4kLjB4NzU1OGI5YTY0NGNjZDNjODE1ZjdiNzE3MjEzZGZmMGIwYTliMGY5OA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGYxZmM5NTgwNzg0MzM1YjI2MTNjMTM5MmE1MzBjMWFhMmE2OWJhM2Q=",
+                  "name": "horse",
+                  "description": "",
+                  "address": "0xf1fc9580784335b2613c1392a530c1aa2a69ba3d",
+                  "symbol": "horse",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "9259376.445014637",
+                  "volume24h": "28190.79",
+                  "createdAt": "2025-03-12T16:09:53",
+                  "creatorAddress": "0x3a5df03dd1a001d7055284c2c2c147cbbc78d142",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "11412753223679531008",
+                        "amountDecimal": 11.41275322367953
+                      },
+                      "amountUsd": "39892.91"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00081142618548527275604584305817329976058",
+                    "currencyAddress": "0xf1fc9580784335b2613c1392a530c1aa2a69ba3d",
+                    "priceInPoolToken": "0.00000023213665399999999829015718232072540416766059934161603450775146484375"
+                  },
+                  "marketCap": "811803.63",
+                  "marketCapDelta24h": "-333497.33",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeifogv6tnrfrblnwyfdboao3d4kwsa4qc2k7befgany4mwy45xp3nu",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x17cd072cbd45031efc21da538c783e0ed3b25dcc",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1MWQ3OTQyNzcyNjVmOWJhNmNlZTMyOQ==",
+                    "handle": "jacob",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eaKVapD,oZ%0IW0MM}IVxXoJ-NxYIDM~oy4=%J%0IroLMya~oykBs.",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVuNzR1cnVibmNxNmkzanZ2dHIybWE0YXI0N2Nna3VpeTV5a21ibnl5amlubGk3NGh4dWE=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVuNzR1cnVibmNxNmkzanZ2dHIybWE0YXI0N2Nna3VpeTV5a21ibnl5amlubGk3NGh4dWE="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/png",
+                    "originalUri": "ipfs://bafybeibf3zpnj4n57ipoyg3lhaphq3sjjto7cmgfypi6xq7dbzggqcg5uy",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJmM3pwbmo0bjU3aXBveWczbGhhcGhxM3NqanRvN2NtZ2Z5cGk2eHE3ZGJ6Z2dxY2c1dXk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJmM3pwbmo0bjU3aXBveWczbGhhcGhxM3NqanRvN2NtZ2Z5cGk2eHE3ZGJ6Z2dxY2c1dXk=",
+                      "blurhash": "enEfsSRjoJj?t6%%V@WVayofNfR-ofazayD*j]t7j[afIUjZofjtWC"
+                    }
+                  },
+                  "uniqueHolders": 41143,
+                  "uniswapV3PoolAddress": "0xadb07748b855204dcfc2524ab7ba7e3a6661498a"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000023028941610014034906489",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZDg0ZTk0MzIxYmM4ZmZjMTcwZDc4ZGMwYjcxNTJmZjY3OWE2YjI0YS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20CreatorToken",
+                  "id": "R3JhcGhRTFpvcmEyMENyZWF0b3JUb2tlbjpCQVNFLU1BSU5ORVQuMHhkODRlOTQzMjFiYzhmZmMxNzBkNzhkYzBiNzE1MmZmNjc5YTZiMjRh",
+                  "name": "annoushka",
+                  "description": "",
+                  "address": "0xd84e94321bc8ffc170d78dc0b7152ff679a6b24a",
+                  "symbol": "annoushka",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "41976.644426",
+                  "volume24h": "19.81",
+                  "createdAt": "2025-06-20T16:20:47",
+                  "creatorAddress": "0x2a57b50be4627b1577db69fffbf57fe54d9f7697",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "9129800466565624233984",
+                        "amountDecimal": 9129.800466565624
+                      },
+                      "amountUsd": "504.42"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00020901769593200391391903541730894639071",
+                    "currencyAddress": "0xd84e94321bc8ffc170d78dc0b7152ff679a6b24a",
+                    "priceInPoolToken": "0.0037831577608080000328649727947549763484857976436614990234375"
+                  },
+                  "marketCap": "232789.38",
+                  "marketCapDelta24h": "-31359.57",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeicnp4b5smttxy5ok4p3mdhx3hyn664dmw7e5hrkz25kseenxwf5hu",
+                  "platformReferrerAddress": "0x0000000000000000000000000000000000000000",
+                  "payoutRecipientAddress": "0x2a57b50be4627b1577db69fffbf57fe54d9f7697",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1MWRiZTA2ZDYxMzg0MGEzODJiMzAxOQ==",
+                    "handle": "annoushka",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eWGR+WAJkEflNy}5JB$en#NyAesl$eWAS5axs:JVWXj@$dW=WCxDn~",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9ldWMubGkvYW5ub3VzaGthLmV0aA==",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9ldWMubGkvYW5ub3VzaGthLmV0aA=="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": null,
+                    "originalUri": "https://euc.li/annoushka.eth",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9ldWMubGkvYW5ub3VzaGthLmV0aA==",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9ldWMubGkvYW5ub3VzaGthLmV0aA==",
+                      "blurhash": "eWGR+WAJkEflNy}5JB$en#NyAesl$eWAS5axs:JVWXj@$dW=WCxDn~"
+                    }
+                  },
+                  "uniqueHolders": 82,
+                  "uniswapV4PoolKey": {
+                    "token0Address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "token1Address": "0xd84e94321bc8ffc170d78dc0b7152ff679a6b24a",
+                    "fee": 30000,
+                    "tickSpacing": 200,
+                    "hookAddress": "0x5e5d19d22c85a4aef7c1fdf25fb22a5a38f71040"
+                  }
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010039549115609813658481862",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4NWYzZmJkMzg3NjMyYjQ3N2QxNmMyNmE5M2UxOGIyNjM5MDZhYTEzMS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDVmM2ZiZDM4NzYzMmI0NzdkMTZjMjZhOTNlMThiMjYzOTA2YWExMzE=",
+                  "name": "Doggo ",
+                  "description": "",
+                  "address": "0x5f3fbd387632b477d16c26a93e18b263906aa131",
+                  "symbol": "Doggo ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "9.657333",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-05-02T20:04:03",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "279806542032865536",
+                        "amountDecimal": 0.27980654203286554
+                      },
+                      "amountUsd": "0.02"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00000042421827640699773970733891520469024360",
+                    "currencyAddress": "0x5f3fbd387632b477d16c26a93e18b263906aa131",
+                    "priceInPoolToken": "0.000007678223882000000471655977440921247989535913802683353424072265625"
+                  },
+                  "marketCap": "532.15",
+                  "marketCapDelta24h": "19.66",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeihl7ivfjwa7pcntbxn46mlwpfcnyz2bxo3koaqmpoc2474x5xesf4",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeief4ahvriqfzw3mhq2bpivvd4tnutuo42xaik3wpc2cenpwkzuwyy",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVmNGFodnJpcWZ6dzNtaHEyYnBpdnZkNHRudXR1bzQyeGFpazN3cGMyY2VucHdrenV3eXk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVmNGFodnJpcWZ6dzNtaHEyYnBpdnZkNHRudXR1bzQyeGFpazN3cGMyY2VucHdrenV3eXk=",
+                      "blurhash": "eSHBo6~VD*xtM{-:bINHkBWB9Zof%MR*WBxtRkWBs:oLxtWWWCkCof"
+                    }
+                  },
+                  "uniqueHolders": 5,
+                  "uniswapV3PoolAddress": "0x27bde6f91c9948e80597b8b0c8cfbab80bd9100d"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010000000000000000000000000",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4N2Y2MDA5Mzk4NmE5YzNmNzYwYzg4OGRhZTIyYTY3MzM5YzMxMjljYi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDdmNjAwOTM5ODZhOWMzZjc2MGM4ODhkYWUyMmE2NzMzOWMzMTI5Y2I=",
+                  "name": "Coining and driving ",
+                  "description": "",
+                  "address": "0x7f60093986a9c3f760c888dae22a67339c3129cb",
+                  "symbol": "Coining and driving ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.548443",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-04-29T12:33:03",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "2208899999999",
+                        "amountDecimal": 0.000002208899999999
+                      },
+                      "amountUsd": "0.01"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00000022089258840422644416810286035005404099",
+                    "currencyAddress": "0x7f60093986a9c3f760c888dae22a67339c3129cb",
+                    "priceInPoolToken": "0.00000000006319399999999999911790941276783055424726143201041850261390209197998046875"
+                  },
+                  "marketCap": "115.34",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeifts4ay3rhlv65h7t2jpvikolj7waldyifk5vqqrz4vzgjd62c2xq",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/png",
+                    "originalUri": "ipfs://bafybeiffseqyl3zhqypmjgzumxxdmfr2hmoqsesawvrtvaxlxjmedpjxjy",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZmc2VxeWwzemhxeXBtamd6dW14eGRtZnIyaG1vcXNlc2F3dnJ0dmF4bHhqbWVkcGp4ank=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZmc2VxeWwzemhxeXBtamd6dW14eGRtZnIyaG1vcXNlc2F3dnJ0dmF4bHhqbWVkcGp4ank=",
+                      "blurhash": "eQGIimQ,x[Ipt6~QkEoeWBbIJW%LWC%1RjE0WGXRM{W=xuIVkVI=oy"
+                    }
+                  },
+                  "uniqueHolders": 3,
+                  "uniswapV3PoolAddress": "0x6070ca7ab69d2a36ecc5445d6d8d04c9cdf5427e"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010000000000000000000000000",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4N2ZiZTg3OGZhYjlmN2Y4MzAxMmY4MWIyODdhOGVjNzE5OGIwYmMwYy4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDdmYmU4NzhmYWI5ZjdmODMwMTJmODFiMjg3YThlYzcxOThiMGJjMGM=",
+                  "name": "when I say I’m an artist ",
+                  "description": "",
+                  "address": "0x7fbe878fab9f7f83012f81b287a8ec7198b0bc0c",
+                  "symbol": "when I say I’m an artist ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.521605",
+                  "volume24h": "0.52",
+                  "createdAt": "2025-05-02T20:23:43",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "27338371123090780",
+                        "amountDecimal": 0.02733837112309078
+                      },
+                      "amountUsd": "0.00"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00000014681942467361162181915468864425808291",
+                    "currencyAddress": "0x7fbe878fab9f7f83012f81b287a8ec7198b0bc0c",
+                    "priceInPoolToken": "0.0000026573876599999998772958821613432434105561696924269199371337890625"
+                  },
+                  "marketCap": "175.10",
+                  "marketCapDelta24h": "108.5",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeie3bu7ugukzfx6rdmh5jqyjwfqcaktyyift2tfx23tvpzg5t7aime",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeiftq6hty5vncp2kulzv7syymvnb5zm5ag35vt5ounomkhtjutcof4",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZ0cTZodHk1dm5jcDJrdWx6djdzeXltdm5iNXptNWFnMzV2dDVvdW5vbWtodGp1dGNvZjQ=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWZ0cTZodHk1dm5jcDJrdWx6djdzeXltdm5iNXptNWFnMzV2dDVvdW5vbWtodGp1dGNvZjQ=",
+                      "blurhash": "eHHUOUyY13#j=qZyROs-tSN1OtSjV@R%RProRiS2xtt8NgR.%0$~NG"
+                    }
+                  },
+                  "uniqueHolders": 3,
+                  "uniswapV3PoolAddress": "0xd79c86c10eef0af066b8b9acefd969b65f1e097e"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010133990075773248803543032",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZDIxMzM1M2VjMTY5NWQ2Y2Y3M2Y3NTkxMDcwYTczNGI0YmExOWZiMC4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGQyMTMzNTNlYzE2OTVkNmNmNzNmNzU5MTA3MGE3MzRiNGJhMTlmYjA=",
+                  "name": "party corner ",
+                  "description": "",
+                  "address": "0xd213353ec1695d6cf73f7591070a734b4ba19fb0",
+                  "symbol": "party corner ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "7.324052",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-05-21T03:07:13",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "1204122309273534976",
+                        "amountDecimal": 1.204122309273535
+                      },
+                      "amountUsd": "0.07"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00000013722227785869411482888380628920332164",
+                    "currencyAddress": "0xd213353ec1695d6cf73f7591070a734b4ba19fb0",
+                    "priceInPoolToken": "0.00000248368217399999996125646399558473120805501821450889110565185546875"
+                  },
+                  "marketCap": "135.86",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeigutdabiujr6xfqtf2a6echrnrdeq6teqitxfrr6icxdc2poeptpu",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeihemiaeiqdn3legrijf5j2dvb75vyndzozzpbj7v57ux6mneg4adm",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhlbWlhZWlxZG4zbGVncmlqZjVqMmR2Yjc1dnluZHpvenpwYmo3djU3dXg2bW5lZzRhZG0=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhlbWlhZWlxZG4zbGVncmlqZjVqMmR2Yjc1dnluZHpvenpwYmo3djU3dXg2bW5lZzRhZG0=",
+                      "blurhash": "eIBU5q|^EMAqkVs:jtR*a}s.AWJRs:wynjNaSMoLn%azjGsooeNaS3"
+                    }
+                  },
+                  "uniqueHolders": 5,
+                  "uniswapV3PoolAddress": "0x69683b5279be5cd5afaed9fc3c2fd2edc8ac3e61"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010035419601005604553135080",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MjUwOTMzYTllMjBmMzQ0OGFiNDIxNGY3ZTFlNDEyYmEzMWM3MjliZS4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDI1MDkzM2E5ZTIwZjM0NDhhYjQyMTRmN2UxZTQxMmJhMzFjNzI5YmU=",
+                  "name": "hoa",
+                  "description": "",
+                  "address": "0x250933a9e20f3448ab4214f7e1e412ba31c729be",
+                  "symbol": "hoa",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.84448",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-05-02T20:08:05",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "134032955863014912",
+                        "amountDecimal": 0.13403295586301492
+                      },
+                      "amountUsd": "0.01"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00000012956479625506510739006043813427085403",
+                    "currencyAddress": "0x250933a9e20f3448ab4214f7e1e412ba31c729be",
+                    "priceInPoolToken": "0.00000234508404799999994620111724852318246803406509570777416229248046875"
+                  },
+                  "marketCap": "104.66",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeif4i37dz4ze3z7bhzrimzri3gvuzmtyko3h5vq3cy67odff5m4jgy",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/png",
+                    "originalUri": "ipfs://bafybeic2jcuzfvs3yrm4ahnigiokezrmbqj3gjfhgvfsojdivtxmddbpu4",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWMyamN1emZ2czN5cm00YWhuaWdpb2tlenJtYnFqM2dqZmhndmZzb2pkaXZ0eG1kZGJwdTQ=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWMyamN1emZ2czN5cm00YWhuaWdpb2tlenJtYnFqM2dqZmhndmZzb2pkaXZ0eG1kZGJwdTQ=",
+                      "blurhash": "eoHC5Ea#9Dj[abRmfQodfQoe4mj@%DayWGxsfQRlfQWC%CazIbazWH"
+                    }
+                  },
+                  "uniqueHolders": 5,
+                  "uniswapV3PoolAddress": "0xba34af33a0bd2da150bd063528d80d6b023fa9f3"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000245747062154005255636944",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZTMzODU4NGJhNjRlZTQwYmJlMTRiMzZiOTMxZDY4NDY1ZjcxZDJkNy4kLjB4NzU1OGI5YTY0NGNjZDNjODE1ZjdiNzE3MjEzZGZmMGIwYTliMGY5OA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGUzMzg1ODRiYTY0ZWU0MGJiZTE0YjM2YjkzMWQ2ODQ2NWY3MWQyZDc=",
+                  "name": "Jesse Honorary ",
+                  "description": "Honorary Kickflip Collective token, but it’s coins. ",
+                  "address": "0xe338584ba64ee40bbe14b36b931d68465f71d2d7",
+                  "symbol": "Jesse Honorary ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "90611.23764141682",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-17T20:03:23",
+                  "creatorAddress": "0x64c0fb503d3d1b1bcb45dae89d4f7e498faef0fc",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "113955725522879440",
+                        "amountDecimal": 0.11395572552287944
+                      },
+                      "amountUsd": "398.33"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000051000412342256570363177698974033892267",
+                    "currencyAddress": "0xe338584ba64ee40bbe14b36b931d68465f71d2d7",
+                    "priceInPoolToken": "0.00000000145904399999999999207561150542898642523681473903707228600978851318359375"
+                  },
+                  "marketCap": "5405.78",
+                  "marketCapDelta24h": "-266.35",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeia5ixpu42kue4xvxe63y2xsx6i7wbrggs3tfvw447glppvwx5gpli",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x64c0fb503d3d1b1bcb45dae89d4f7e498faef0fc",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY2MTY4NjFjZTQ1MzM3YjIzZTNlNjg4Yw==",
+                    "handle": "ezekiel",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eXN,uXTJ~qtR_39FWCxusoIp_3a0Ioozn4wJV@R+ozNG4:X8nOnioz",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJkY2NhemRubWxiNTdzaHlrM2Nzb2hzN3FkaWk3NnB3cTI2YXY2dnVhd2phbmIzNWtpbjQ=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJkY2NhemRubWxiNTdzaHlrM2Nzb2hzN3FkaWk3NnB3cTI2YXY2dnVhd2phbmIzNWtpbjQ="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/gif",
+                    "originalUri": "ipfs://bafybeid2q65fmy6pg7o6jowtkds6jbftlwoiqmsmjhy4qtayfb5bn7mb7i",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQycTY1Zm15NnBnN282am93dGtkczZqYmZ0bHdvaXFtc21qaHk0cXRheWZiNWJuN21iN2k=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWQycTY1Zm15NnBnN282am93dGtkczZqYmZ0bHdvaXFtc21qaHk0cXRheWZiNWJuN21iN2k=",
+                      "blurhash": "eIFi#~j?ItWExp0ej[WCWVoen.az$}s.N0jdayxXodRmbCj@N1WDxW"
+                    }
+                  },
+                  "uniqueHolders": 6947,
+                  "uniswapV3PoolAddress": "0xa64f866968edce787668645bb4d5a1b7e64d8316"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010115804904045466289990712",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4YThlNmZlNWYzZTY2NDUwMmI1ZmExNTMxZDgxMzRiNDAyMzQwZjgzYy4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGE4ZTZmZTVmM2U2NjQ1MDJiNWZhMTUzMWQ4MTM0YjQwMjM0MGY4M2M=",
+                  "name": "DOA ",
+                  "description": "",
+                  "address": "0xa8e6fe5f3e664502b5fa1531d8134b402340f83c",
+                  "symbol": "DOA ",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "4.676105",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-05-04T13:43:03",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "760421637679915008",
+                        "amountDecimal": 0.760421637679915
+                      },
+                      "amountUsd": "0.04"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000000094962912472510227754452440191975635344",
+                    "currencyAddress": "0xa8e6fe5f3e664502b5fa1531d8134b402340f83c",
+                    "priceInPoolToken": "0.000001718800304000000003033896307791383861740541760809719562530517578125"
+                  },
+                  "marketCap": "19.32",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeifezpfp3r4jc7iigd5kzc46egb424ammjkfhdjcygi4vw2rkhekae",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeig2lqa6hdpw52ubknck5ya4omcc5lw2w7jo4ufannulwcibttmeh4",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWcybHFhNmhkcHc1MnVia25jazV5YTRvbWNjNWx3Mnc3am80dWZhbm51bHdjaWJ0dG1laDQ=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWcybHFhNmhkcHc1MnVia25jazV5YTRvbWNjNWx3Mnc3am80dWZhbm51bHdjaWJ0dG1laDQ=",
+                      "blurhash": "eLHn]84;M|NG~VVrIVNHRjjb?a%Mozj=IVMxM{ofWBRk?HofIVt6xa"
+                    }
+                  },
+                  "uniqueHolders": 6,
+                  "uniswapV3PoolAddress": "0xdd63ed8f17301411ef8851f610799d4187959bf3"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000168921788952672114734108",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4YWU3ZGM4OTI1MDhmNzMzMjE4NDdhNjBiM2ZlZTVmZThhY2JhZjAzNi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGFlN2RjODkyNTA4ZjczMzIxODQ3YTYwYjNmZWU1ZmU4YWNiYWYwMzY=",
+                  "name": "Locked In",
+                  "description": "Chronically online, screenmaxxing, and high on wifi\nby Cait Cavell ",
+                  "address": "0xae7dc892508f73321847a60b3fee5fe8acbaf036",
+                  "symbol": "Locked In",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "53939.76883581671",
+                  "volume24h": "1.03",
+                  "createdAt": "2025-03-21T17:45:19",
+                  "creatorAddress": "0x67518ee121a2d762ebe4cf568447bd91c5a35ace",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "81434053012350192",
+                        "amountDecimal": 0.0814340530123502
+                      },
+                      "amountUsd": "284.65"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000055468808573871262039026500739493595193",
+                    "currencyAddress": "0xae7dc892508f73321847a60b3fee5fe8acbaf036",
+                    "priceInPoolToken": "0.000000001586877999999999987179207436012277898651490204429137520492076873779296875"
+                  },
+                  "marketCap": "5745.51",
+                  "marketCapDelta24h": "-315.47",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeibmaxsypcpi4ww6ult3v665zlykn5yf2fckdfmmlfw7nww2gvat7m",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0xd9a9c85211cf7b0dee0cbac110ffe473b7660e75",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY3ZDViNmFiODRkNDIxZjQxNjhjODcxMw==",
+                    "handle": "cait_cavell",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eQH_oSXA~XM}xu.9?HIoM{xu~qR+%1Rjt8_3D%t7RjR%%MNGWBRjRj",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNkbm00dnl3YW1xN21pbGR2ZHNydDZheXdwYzUyaHdpeTY2MmN5bGdna3Y0b2diNmNhcHk=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWNkbm00dnl3YW1xN21pbGR2ZHNydDZheXdwYzUyaHdpeTY2MmN5bGdna3Y0b2diNmNhcHk="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeidjaj6ihp4ke3wyv6zipayt2sjmyjgjhm3eahlcickgf22rhmmi24",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRqYWo2aWhwNGtlM3d5djZ6aXBheXQyc2pteWpnamhtM2VhaGxjaWNrZ2YyMnJobW1pMjQ=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWRqYWo2aWhwNGtlM3d5djZ6aXBheXQyc2pteWpnamhtM2VhaGxjaWNrZ2YyMnJobW1pMjQ=",
+                      "blurhash": "eQH_oSXA~XM}xu.9?HIoM{xu~qR+%1Rjt8_3D%t7RjR%%MNGWBRjRj"
+                    }
+                  },
+                  "uniqueHolders": 830,
+                  "uniswapV3PoolAddress": "0x66da1d302148df2261b56b355d70f958a4da9e1a"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000278835480635388736578479",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4MmUzNTIzOTFlZGE2YjlkNjcyNGI2OGRhZTVlYzcyYThhMDViOTYxMS4kLjB4NzU1OGI5YTY0NGNjZDNjODE1ZjdiNzE3MjEzZGZmMGIwYTliMGY5OA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weDJlMzUyMzkxZWRhNmI5ZDY3MjRiNjhkYWU1ZWM3MmE4YTA1Yjk2MTE=",
+                  "name": "ELIMINATED",
+                  "description": "",
+                  "address": "0x2e352391eda6b9d6724b68dae5ec72a8a05b9611",
+                  "symbol": "ELIMINATED",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "29238.61279682355",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-03-13T01:24:35",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "61483025740363432",
+                        "amountDecimal": 0.061483025740363434
+                      },
+                      "amountUsd": "214.91"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.0000032306231408996902661125339393607988966",
+                    "currencyAddress": "0x2e352391eda6b9d6724b68dae5ec72a8a05b9611",
+                    "priceInPoolToken": "0.000000000924232000000000040203427501168953472898692780290730297565460205078125"
+                  },
+                  "marketCap": "2350.37",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeiakss7ncrdshcxbowzzkqikxsqxxxgvdnctgs5b5vgprabgdhjlji",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x7558b9a644ccd3c815f7b717213dff0b0a9b0f98",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/png",
+                    "originalUri": "ipfs://bafybeihb33vcr7kfsu4zlbiu55eoptn7oi2hrm2m5r44nhmh6dblr3nycm",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhiMzN2Y3I3a2ZzdTR6bGJpdTU1ZW9wdG43b2kyaHJtMm01cjQ0bmhtaDZkYmxyM255Y20=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWhiMzN2Y3I3a2ZzdTR6bGJpdTU1ZW9wdG43b2kyaHJtMm01cjQ0bmhtaDZkYmxyM255Y20=",
+                      "blurhash": "eA7vlqWV1Io0g3wJfkS$oLRj1dj[=Ia}s:AYjZ$OWWj[#mj[S#a|R*"
+                    }
+                  },
+                  "uniqueHolders": 82,
+                  "uniswapV3PoolAddress": "0xedfa4499e5b9bccd5fc6064720428f73eaf5e3b3"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000000000981013366457802296167",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4ZjFmYzk1ODA3ODQzMzViMjYxM2MxMzkyYTUzMGMxYWEyYTY5YmEzZC4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGYxZmM5NTgwNzg0MzM1YjI2MTNjMTM5MmE1MzBjMWFhMmE2OWJhM2Q=",
+                  "name": "horse",
+                  "description": "",
+                  "address": "0xf1fc9580784335b2613c1392a530c1aa2a69ba3d",
+                  "symbol": "horse",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "9259376.445014637",
+                  "volume24h": "28190.79",
+                  "createdAt": "2025-03-12T16:09:53",
+                  "creatorAddress": "0x3a5df03dd1a001d7055284c2c2c147cbbc78d142",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x0000000000000000000000000000000000000000",
+                        "amountRaw": "11412753223679531008",
+                        "amountDecimal": 11.41275322367953
+                      },
+                      "amountUsd": "39892.91"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x4200000000000000000000000000000000000006",
+                    "name": "WETH",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.00081142618548527275604584305817329976058",
+                    "currencyAddress": "0xf1fc9580784335b2613c1392a530c1aa2a69ba3d",
+                    "priceInPoolToken": "0.00000023213665399999999829015718232072540416766059934161603450775146484375"
+                  },
+                  "marketCap": "811803.63",
+                  "marketCapDelta24h": "-333497.33",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeifogv6tnrfrblnwyfdboao3d4kwsa4qc2k7befgany4mwy45xp3nu",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x17cd072cbd45031efc21da538c783e0ed3b25dcc",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1MWQ3OTQyNzcyNjVmOWJhNmNlZTMyOQ==",
+                    "handle": "jacob",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "eaKVapD,oZ%0IW0MM}IVxXoJ-NxYIDM~oy4=%J%0IroLMya~oykBs.",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVuNzR1cnVibmNxNmkzanZ2dHIybWE0YXI0N2Nna3VpeTV5a21ibnl5amlubGk3NGh4dWE=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWVuNzR1cnVibmNxNmkzanZ2dHIybWE0YXI0N2Nna3VpeTV5a21ibnl5amlubGk3NGh4dWE="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/png",
+                    "originalUri": "ipfs://bafybeibf3zpnj4n57ipoyg3lhaphq3sjjto7cmgfypi6xq7dbzggqcg5uy",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJmM3pwbmo0bjU3aXBveWczbGhhcGhxM3NqanRvN2NtZ2Z5cGk2eHE3ZGJ6Z2dxY2c1dXk=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWJmM3pwbmo0bjU3aXBveWczbGhhcGhxM3NqanRvN2NtZ2Z5cGk2eHE3ZGJ6Z2dxY2c1dXk=",
+                      "blurhash": "enEfsSRjoJj?t6%%V@WVayofNfR-ofazayD*j]t7j[afIUjZofjtWC"
+                    }
+                  },
+                  "uniqueHolders": 41143,
+                  "uniswapV3PoolAddress": "0xadb07748b855204dcfc2524ab7ba7e3a6661498a"
+                }
+              }
+            },
+            {
+              "node": {
+                "balance": "000000000000000000000000000000000000000000000000000010052230799769707956049820",
+                "id": "R3JhcGhRTENvaW5CYWxhbmNlOkJBU0UtTUFJTk5FVC4kLjB4YzgxYjQ1MzEwZWYzMDQyNDE2YzU1ZGNjMjZkODI5MDg0NjQzYjBmNi4kLjB4MGY2NmRiMjIzNTY5MmJhNDYwMWY4NWUxZjNlODMzMzg0OWRjNzgzZA==",
+                "coin": {
+                  "__typename": "GraphQLZora20Token",
+                  "id": "R3JhcGhRTFpvcmEyMFRva2VuOkJBU0UtTUFJTk5FVC4weGM4MWI0NTMxMGVmMzA0MjQxNmM1NWRjYzI2ZDgyOTA4NDY0M2IwZjY=",
+                  "name": "Beans",
+                  "description": "",
+                  "address": "0xc81b45310ef3042416c55dcc26d829084643b0f6",
+                  "symbol": "Beans",
+                  "totalSupply": "1000000000",
+                  "totalVolume": "0.779037",
+                  "volume24h": "0.0",
+                  "createdAt": "2025-05-01T09:56:17",
+                  "creatorAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorEarnings": [
+                    {
+                      "amount": {
+                        "currencyAddress": "0x1111111111166b7fe7bd91427724b487980afc69",
+                        "amountRaw": "148150026334575360",
+                        "amountDecimal": 0.14815002633457536
+                      },
+                      "amountUsd": "0.01"
+                    }
+                  ],
+                  "poolCurrencyToken": {
+                    "address": "0x1111111111166b7fe7bd91427724b487980afc69",
+                    "name": "ZORA",
+                    "decimals": 18
+                  },
+                  "tokenPrice": {
+                    "priceInUsdc": "0.000000077521131844368534204926330400667203613",
+                    "currencyAddress": "0xc81b45310ef3042416c55dcc26d829084643b0f6",
+                    "priceInPoolToken": "0.000001403109293000000104407434982356495112298944150097668170928955078125"
+                  },
+                  "marketCap": "15.47",
+                  "marketCapDelta24h": "0.0",
+                  "chainId": 8453,
+                  "tokenUri": "ipfs://bafybeifabgjfxxmni7f5rhsyr7obynbd6h5tav3b7gavpl3ue3k5ammoa4",
+                  "platformReferrerAddress": "0x7bf90111ad7c22bec9e9dff8a01a44713cc1b1b6",
+                  "payoutRecipientAddress": "0x0f66db2235692ba4601f85e1f3e8333849dc783d",
+                  "creatorProfile": {
+                    "id": "R3JhcGhRTEFjY291bnRQcm9maWxlOjY1OWIwZDc1YjZmZTllNDBjNDEyZGZjYg==",
+                    "handle": "bobseth",
+                    "avatar": {
+                      "previewImage": {
+                        "blurhash": "elDv+nT0t8afX8?wt7R+oKbIx]RPn$WBoLRkoJR*n%aes:W=j[bHae",
+                        "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0=",
+                        "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWdubGxwdHJkY3U0dW03cnloM2N5ZmJxNjY3cnVxM3JpYWUyZzI1bHdnbGZ3cGhraWU0Ym0="
+                      }
+                    }
+                  },
+                  "mediaContent": {
+                    "mimeType": "image/jpeg",
+                    "originalUri": "ipfs://bafybeiaawjkxsj342tfmydvdwl2cyniqbk5tcawtrvngahgptvktv3s7pa",
+                    "previewImage": {
+                      "small": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:600:600/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWFhd2preHNqMzQydGZteWR2ZHdsMmN5bmlxYms1dGNhd3Rydm5nYWhncHR2a3R2M3M3cGE=",
+                      "medium": "https://scontent-iad4-1.choicecdn.com/-/rs:fit:1200:1200/f:best/aHR0cHM6Ly9tYWdpYy5kZWNlbnRyYWxpemVkLWNvbnRlbnQuY29tL2lwZnMvYmFmeWJlaWFhd2preHNqMzQydGZteWR2ZHdsMmN5bmlxYms1dGNhd3Rydm5nYWhncHR2a3R2M3M3cGE=",
+                      "blurhash": "e47wmDn50Lo}xC=|#mM{NIs:=yw{WBxaxZV]sAs9V@j]WBRjsA-Voz"
+                    }
+                  },
+                  "uniqueHolders": 5,
+                  "uniswapV3PoolAddress": "0x5447acfc415ea06f8ba8073f882a35f90ec5c6d2"
+                }
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "endCursor": "eyJjb2luX3ZhbHVlIjogNy43OTI2MDMwOTE1ODk2OTZlKzE3LCAiY29sbGVjdGlvbl9hZGRyZXNzIjogIjB4YzgxYjQ1MzEwZWYzMDQyNDE2YzU1ZGNjMjZkODI5MDg0NjQzYjBmNiJ9"
+          }
+        }
+      }
+    },
+    "request": {},
+    "response": {}
+  }
+}
